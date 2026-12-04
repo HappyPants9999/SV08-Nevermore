@@ -104,7 +104,7 @@
             "temperature_sensor mcu_temp",
             "temperature_sensor Host_temp"
           ],
-          "timestamp": "2026-12-04T18:37:59Z"
+          "timestamp": "2026-12-04T18:50:41Z"
         },
         "optional": []
       },
@@ -112,6 +112,7 @@
         "bed": "heater_bed",
         "hotend": "extruder"
       },
+      "hostname": "nevermore",
       "leds": {
         "selected": [],
         "strip": ""
@@ -153,6 +154,7 @@
         "turbo_outer": 50.0
       },
       "preset_applied": "@type:Voron 2.4",
+      "printer_name": "nevermore",
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
