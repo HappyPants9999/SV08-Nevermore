@@ -278,6 +278,7 @@
         }
       },
       "preset_applied": "@type:Voron 2.4",
+      "printer_image": "shipped:ratrig-vcore3",
       "printer_name": "nevermore",
       "temp_sensors": {
         "bed": "heater_bed",
