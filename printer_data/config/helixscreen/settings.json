@@ -114,8 +114,14 @@
       },
       "hostname": "nevermore",
       "leds": {
+        "auto_state": {
+          "strips": [
+            "neopixel indx"
+          ]
+        },
+        "light_button_pending": "neopixel indx",
         "selected": [],
-        "strip": ""
+        "strip": "neopixel indx"
       },
       "maintenance": {
         "meters": {
