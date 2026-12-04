@@ -1,6 +1,6 @@
 {
   "active_printer_id": "default",
-  "config_version": 35,
+  "config_version": 36,
   "dark_mode": true,
   "display": {
     "bed_mesh_render_mode": 0,
@@ -149,6 +149,7 @@
         "turbo_inner": 10.0,
         "turbo_outer": 50.0
       },
+      "preset_applied": "@type:Voron 2.4",
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
