@@ -135,5 +135,6 @@
   "telemetry_enabled": false,
   "theme": {
     "preset": 0
-  }
+  },
+  "wifi_country_last_seen": "US"
 }

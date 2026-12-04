@@ -11,7 +11,7 @@ HOSTSERIAL='36FFD4054755303914601357-if00'
 
 # I'm an array so I look like: TOOLHEADSERIAL=('YYYYYYY')
 # For multiple serials/toolheads use (mind the space in between items!): TOOLHEADSERIALS=('YYYYYYY1' 'YYYYYYY2' 'YYYYYYY3')
-TOOLHEADSERIALS=('56FF6D065049755521280367-if00') # For multiple serials use: TOOLHEADSERIALS=('SERIAL_1' 'SERIAL_2' 'SERIAL_3')
+TOOLHEADSERIALS=('XXXXXXXX') # For multiple serials use: TOOLHEADSERIALS=('SERIAL_1' 'SERIAL_2' 'SERIAL_3')
 
 # I'm a string, so I look like: EDDYSERIAL='XXXXXXXX'
 # This assumes your Eddy has the Katapult bootloader!
