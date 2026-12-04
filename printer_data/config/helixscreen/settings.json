@@ -73,12 +73,36 @@
       "fans": {
         "chamber": "",
         "exhaust": "",
-        "hotend": "heater_fan hotend_fan",
+        "hotend": "heater_fan indx_heatsink",
         "part": "fan"
+      },
+      "filament": {
+        "legacy_tool_import_done": true
       },
       "hardware": {
         "expected": [],
-        "last_snapshot": {},
+        "last_snapshot": {
+          "fans": [
+            "heater_fan indx_heatsink",
+            "fan",
+            "controller_fan MCU_fan"
+          ],
+          "filament_sensors": [],
+          "heaters": [
+            "heater_bed",
+            "extruder"
+          ],
+          "leds": [
+            "neopixel indx",
+            "led Printer_Lights"
+          ],
+          "sensors": [
+            "tmc2240 extruder",
+            "temperature_sensor mcu_temp",
+            "temperature_sensor Host_temp"
+          ],
+          "timestamp": "2026-12-04T13:49:08Z"
+        },
         "optional": []
       },
       "heaters": {
@@ -128,7 +152,8 @@
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
-      }
+      },
+      "type": "Voron 2.4"
     },
     "show_printer_switcher": false
   },
