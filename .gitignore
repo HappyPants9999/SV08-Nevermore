@@ -6,5 +6,5 @@ printer-[0-9]*_[0-9]*.cfg
 30-wifis-dhcp.yaml.bak
 *.bkp
 *.csv
-*.zip
+INDX-v1-beta.14.2.zip
 ShakeTune_results
