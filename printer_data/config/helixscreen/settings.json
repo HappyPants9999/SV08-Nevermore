@@ -83,7 +83,14 @@
         "legacy_tool_import_done": true
       },
       "hardware": {
-        "expected": [],
+        "expected": [
+          "heater_bed",
+          "extruder",
+          "fan",
+          "heater_fan indx_heatsink",
+          "neopixel indx",
+          "indx"
+        ],
         "last_snapshot": {
           "fans": [
             "heater_fan indx_heatsink",
@@ -104,7 +111,7 @@
             "temperature_sensor mcu_temp",
             "temperature_sensor Host_temp"
           ],
-          "timestamp": "2026-12-04T18:51:26Z"
+          "timestamp": "2026-12-04T18:53:06Z"
         },
         "optional": []
       },
@@ -119,7 +126,7 @@
             "neopixel indx"
           ]
         },
-        "light_button_pending": "neopixel indx",
+        "light_button_pending": null,
         "selected": [],
         "strip": "neopixel indx"
       },
@@ -159,13 +166,123 @@
         "turbo_inner": 10.0,
         "turbo_outer": 50.0
       },
+      "panel_widgets": {
+        "home": {
+          "default": {
+            "hash": "34c7c5abbd56127f",
+            "signature": "medium|12|8|||ams_is_tool_changer=1|table=1"
+          },
+          "grid": "12x8",
+          "main_page_index": 0,
+          "next_page_id": 1,
+          "pages": [
+            {
+              "id": "main",
+              "widgets": [
+                {
+                  "col": 0,
+                  "colspan": 6,
+                  "enabled": true,
+                  "id": "printer_image",
+                  "row": 0,
+                  "rowspan": 4
+                },
+                {
+                  "col": 8,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "fan_stack",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 10,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "notifications",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 0,
+                  "colspan": 8,
+                  "config": {
+                    "layout_style": "detailed"
+                  },
+                  "enabled": true,
+                  "id": "print_status",
+                  "row": 4,
+                  "rowspan": 4
+                },
+                {
+                  "col": 8,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "temp_graph",
+                  "row": 4,
+                  "rowspan": 4
+                },
+                {
+                  "col": 8,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "tool_switcher",
+                  "row": 2,
+                  "rowspan": 2
+                },
+                {
+                  "col": -1,
+                  "colspan": 2,
+                  "enabled": false,
+                  "id": "led",
+                  "row": -1,
+                  "rowspan": 2
+                },
+                {
+                  "col": -1,
+                  "colspan": 2,
+                  "enabled": false,
+                  "id": "temperature",
+                  "row": -1,
+                  "rowspan": 2
+                },
+                {
+                  "col": -1,
+                  "colspan": 2,
+                  "enabled": false,
+                  "id": "filament",
+                  "row": -1,
+                  "rowspan": 2
+                },
+                {
+                  "col": -1,
+                  "colspan": 8,
+                  "enabled": false,
+                  "id": "tips",
+                  "row": -1,
+                  "rowspan": 4
+                },
+                {
+                  "col": -1,
+                  "colspan": 2,
+                  "enabled": false,
+                  "id": "bed_temperature",
+                  "row": -1,
+                  "rowspan": 2
+                }
+              ]
+            }
+          ]
+        }
+      },
       "preset_applied": "@type:Voron 2.4",
       "printer_name": "nevermore",
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
       },
-      "type": "Voron 2.4"
+      "type": "Voron 2.4",
+      "wizard_completed": true
     },
     "show_printer_switcher": false
   },
@@ -173,5 +290,6 @@
   "theme": {
     "preset": 0
   },
-  "wifi_country_last_seen": "US"
+  "wifi_country_last_seen": "US",
+  "wizard_completed": true
 }
