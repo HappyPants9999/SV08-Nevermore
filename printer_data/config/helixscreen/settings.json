@@ -46,6 +46,7 @@
       "valid": true
     }
   },
+  "language": "en",
   "log_path": "/tmp/helixscreen.log",
   "motion": {
     "jog_mode": 1
