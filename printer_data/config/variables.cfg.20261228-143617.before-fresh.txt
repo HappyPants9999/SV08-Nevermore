@@ -1,0 +1,12 @@
+[Variables]
+active_tool = -1
+indx_cal = {'running': 'Dock T0 and load cell', 'hw': 1}
+indx_setup_rev = 14
+indx_telemetry_id = '553c1ee48baa'
+indx_tools_db = {'Valborg': {'g': 0.0, 'ab': 0.0, 'abt': 0.0, 'slot': 0}}
+lock_clear_e = 0.0
+t0_name = 'Valborg'
+tc_mode = 'normal'
+tool_count = 1
+toolhead_state = 0
+
