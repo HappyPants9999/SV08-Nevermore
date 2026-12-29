@@ -97,7 +97,8 @@
           "fans": [
             "heater_fan indx_heatsink",
             "fan",
-            "controller_fan MCU_fan"
+            "controller_fan MCU_fan",
+            "heater_fan bed_board_fan"
           ],
           "filament_sensors": [],
           "heaters": [
@@ -114,7 +115,7 @@
             "temperature_sensor mcu_temp",
             "temperature_sensor Host_temp"
           ],
-          "timestamp": "2026-12-29T20:43:00Z"
+          "timestamp": "2026-12-29T20:45:17Z"
         },
         "optional": []
       },
