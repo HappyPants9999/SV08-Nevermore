@@ -111,10 +111,11 @@
           "sensors": [
             "tmc2240 extruder",
             "temperature_sensor SKR_Pico",
+            "temperature_sensor scanner_coil",
             "temperature_sensor mcu_temp",
             "temperature_sensor Host_temp"
           ],
-          "timestamp": "2026-12-29T13:01:56Z"
+          "timestamp": "2026-12-29T13:26:17Z"
         },
         "optional": []
       },
