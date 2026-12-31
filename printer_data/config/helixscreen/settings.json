@@ -100,7 +100,16 @@
             "controller_fan MCU_fan",
             "heater_fan bed_board_fan"
           ],
-          "filament_sensors": [],
+          "filament_sensors": [
+            "filament_switch_sensor t0_runout",
+            "filament_switch_sensor t1_runout",
+            "filament_switch_sensor t2_runout",
+            "filament_switch_sensor t3_runout",
+            "filament_switch_sensor t4_runout",
+            "filament_switch_sensor t5_runout",
+            "filament_switch_sensor t6_runout",
+            "filament_switch_sensor t7_runout"
+          ],
           "heaters": [
             "heater_bed",
             "extruder"
@@ -116,7 +125,7 @@
             "temperature_sensor mcu_temp",
             "temperature_sensor Host_temp"
           ],
-          "timestamp": "2026-12-30T21:22:02Z"
+          "timestamp": "2026-12-31T02:09:29Z"
         },
         "optional": []
       },
